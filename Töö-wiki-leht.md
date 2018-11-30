@@ -6,7 +6,8 @@ tiimiliikmed:
 -Rasmus Kuht  
 
 tööjaotus:  
-Keegi väga tööd teha ei viitsinud. Maksim oli juba ainest läbikukkunud. Otsustasin, et ei soovi ise ka ainest läbi kukkuda ja tegin üksi kogu töö ära. Ei olnud väga muud valikut. Tegin css, html ja javascripti kõik ise (Lauri Lomp).  
+Keegi väga tööd teha ei viitsinud. Maksim oli juba ainest läbikukkunud. Otsustasin, et ei soovi ise ka ainest läbi kukkuda ja tegin üksi kogu töö ära. Ei olnud väga muud valikut. Ei sooviks väga 13. nädalal ainest läbikukkuda.   
+Tegin css, html ja javascripti kõik ise (Lauri Lomp).  
 
 raskused:  
 Tiimiga töö tegemine  
